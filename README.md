@@ -4,14 +4,72 @@ A weekly digest of what matters at the intersection of **cybersecurity and artif
 
 Maintained by [@roatienza](https://github.com/roatienza). New edition every Monday.
 
-**Latest edition: [Week 47 — Nov 16–23, 2026](issues/2026-W47-nov-16-23.md)**
+**Latest edition: [Week 48 — Nov 23–30, 2026](issues/2026-W48-nov-23-30.md)**
 
 **Table of contents** (latest first):
 
 | # | Edition | Week | Highlights |
 |---|---------|------|------------|
-| 1 | [Week 47 — Nov 16–23, 2026](issues/2026-W47-nov-16-23.md) | Nov 16–23, 2026 | GTIG exploit_agent; EC ARTEx breach; Cairn zero-day; MAI Cyber 2 Flash; Applied Compute $4.5B |
-| 2 | [Week 46 — Nov 9–16, 2026](issues/2026-W46-nov-09-16.md) | Nov 9–16, 2026 | FBI ARTEx flash alert; Claude Fable/Mythos 5.2; Cisco AI Defense × Mythos; Cloudflare agentic-web; CHECKMATE/HPTSA |
+| 1 | [Week 48 — Nov 23–30, 2026](issues/2026-W48-nov-23-30.md) | Nov 23–30, 2026 | CrowdStrike $43.9B Zscaler buy; Cisco×OpenAI Shirudo; College Board breach; Iris cyber-misuse monitors; MCP schema drift |
+| 2 | [Week 47 — Nov 16–23, 2026](issues/2026-W47-nov-16-23.md) | Nov 16–23, 2026 | GTIG exploit_agent; EC ARTEx breach; Cairn zero-day; MAI Cyber 2 Flash; Applied Compute $4.5B |
+| 3 | [Week 46 — Nov 9–16, 2026](issues/2026-W46-nov-09-16.md) | Nov 9–16, 2026 | FBI ARTEx flash alert; Claude Fable/Mythos 5.2; Cisco AI Defense × Mythos; Cloudflare agentic-web; CHECKMATE/HPTSA |
+
+---
+
+# Week 48 — Nov 23–30, 2026
+
+## 🔴 Top story: The platform era arrives — CrowdStrike to buy Zscaler for $43.9B, and Cisco × OpenAI ship Shirudo
+
+Two announcements in the same week bookend the AI-security stack: one consolidates the market, the other open-sources a machine-speed defense primitive.
+
+- **CrowdStrike to acquire Zscaler for $43.9B (all-stock, announced Nov 23).** The largest cybersecurity deal ever. CrowdStrike gets network security and zero trust (Zscaler's ~8,000 customers, many not yet Falcon customers) to sit beside endpoint, identity and data security — over $10B of combined recurring revenue. Both companies framed the deal around the same thesis: **securing AI agent connections** — the traffic that agents generate needs the same device+network joint visibility that human traffic got from SASE ([Help Net Security](https://www.helpnetsecurity.com/2026/11/23/crowdstrike-zscaler-43-9-billion-acquisition/), [CRN](https://www.crn.com/news/security/2026/crowdstrike-zscaler-deal-is-a-defining-moment-for-cybersecurity-market-partners), [Forbes](https://www.forbes.com/sites/jonmarkman/2026/11/24/crowdstrike-buys-zscaler-for-44-billion-to-combine-device-and-network-data/)). Talks had leaked via Bloomberg on Nov 20 ([Unite.AI](https://www.unite.ai/crowdstrike-reportedly-in-talks-to-acquire-ai-security-partner-zscaler/)). Coming a week after Palo Alto's $4.5B Applied Compute buy, the consolidation logic is explicit: buy the platform, bolt on AI.
+- **Cisco and OpenAI launch Shirudo (Nov 23).** An open-source project that lets a Linux system **defend itself at machine speed while a patch is still pending**: eBPF-based runtime sensors feed an AI agent, which generates narrow, temporary exploit-protection "shields" for the vulnerable code path — no reboot, no waiting for the vendor. Demoed against Java4Shell, the CISA-flagged Java flaw AI researchers found-and-exploited in three hours earlier this month ([SiliconANGLE](https://siliconangle.com/2026/11/23/cisco-and-openai-launch-shirudo-an-open-source-infrastructure-shield-to-protect-against-ai-driven-cyberattacks/), [Bleeping Computer](https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/), [SecurityWeek](https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/)).
+
+**Why it matters:** Week 47 established that autonomous offense is real (GTIG, EC, Cairn). Week 48 is the first structured response at both layers: market consolidation to deliver integrated defense at scale, and an open-source, patch-window-shrinking runtime defense built by a hyperscaler AI lab and the networking incumbent. The disclose→patch→exploit race now has a machine-speed answer on the defensive side too.
+
+## 📊 The week's other top items
+
+- **College Board breach confirmed (Nov 29):** unauthorized password changes reported by students over Thanksgiving led the company to confirm a data breach ([Bleeping Computer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)).
+- **CrowdStrike crosses $1B in cloud-security ARR** (reported Dec 1) — context for why it can spend $43.9B, and a marker for how fast cloud security has grown inside the Falcon platform ([Motley Fool via Yahoo](https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-rocketed-higher-004824542.html)).
+- **Anthropic delays its next frontier model for safety work** (reported Dec 1) — the first visible instance of a frontier lab slipping a release calendar explicitly for safety hardening; relevant to security teams planning around model-upgrade windows ([PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements/)).
+
+## 💰 Deals & market
+
+- **CrowdStrike–Zscaler, $43.9B, all-stock** (see top story). Redraws the platform map: CrowdStrike+Zscaler vs. Palo Alto+Applied Compute, with Microsoft's MAI/Perception stack as the third pole. Partners call it a "defining moment" for the market ([CRN](https://www.crn.com/news/security/2026/crowdstrike-zscaler-deal-is-a-defining-moment-for-cybersecurity-market-partners)).
+- Watch for regulatory review: an all-stock deal of this size in a "national-security-adjacent" market invites CFIUS/DOJ attention into 2027.
+
+## 📄 Research & papers (arXiv, week of Nov 23–30)
+
+- **Monitoring Activations for Real-Time Detection of Cyber Misuse** ([arXiv:2611.37857](https://arxiv.org/abs/2611.37857)) — the "Iris Cyber Prob" monitors: activation-level monitors catch cyber misuse by an LLM agent in real time without running a second LLM over every step. Directly relevant to Week 47's accountability problem — cheap runtime oversight of dual-use cyber agents.
+- **Security Fix Dynamics: the Case of the Linux Kernel** ([arXiv:2611.41856](https://arxiv.org/abs/2611.41856)) — measures how AI tooling changed vulnerability discovery/fix rates in the kernel in 2026, after a stable 2018–2025 baseline. Early empirical evidence for the "AI destabilized the patch pipeline" hypothesis this digest has been tracking.
+- **Can AI Agents Find Flaws in Cryptographic Proofs?** ([arXiv:2611.38656](https://arxiv.org/abs/2611.38656)) — A0: agents audit cryptographic proofs where no crash-oracle exists; reward engineering turns expert judgment into a training signal. Moves agent vuln-finding from memory-safe code into math.
+- **Agent-Targeted Cloaking on the Web** ([arXiv:2611.38549](https://arxiv.org/abs/2611.38549)) — sites can serve agents different content than users see; the paper systematizes how agents can be steered or denied, an inference-time trust gap nobody's product surface covers yet.
+- **SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority** ([arXiv:2611.30750](https://arxiv.org/abs/2611.30750)) — of 8 surveyed MCP clients/scanners, none re-approves a tool whose JSON schema quietly gains power; non-amplification defined formally with a Coq proof. Supply-chain risk for the MCP ecosystem specifically.
+- **Intent-Conditioned Argument Mediation for Tool-Using LLM Agents** ([arXiv:2611.30745](https://arxiv.org/abs/2611.30745)) — blocks tool calls whose arguments are *valid but never requested by the user* — the trusted-but-unauthorized hole left by provenance-only defenses.
+- **ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning** ([arXiv:2611.39602](https://arxiv.org/abs/2611.39602)) — proof generation leaks model secrets via memory-access patterns; zero-knowledge protects the transcript, not the prover. New attack surface for confidential-model-as-a-service.
+- **Task-Completion Attacks on Video LLMs (ISC-G)** ([arXiv:2611.39624](https://arxiv.org/abs/2611.39624)) — internal safety collapse migrates to video: harmful queries hidden as data fields of benign record frames. Multimodal request-form safety training is not holding.
+- **RRC Ping-Pong: Pre-Authentication DoS Loops in 4G/5G** ([arXiv:2611.37545](https://arxiv.org/abs/2611.37545)) — one fake base station can pin real phones in signaling loops; vendor-specific hardening (retry budgets) makes the flaw non-uniform. Critical-infrastructure availability.
+- **When Developers Build Security Tools for Themselves** ([arXiv:2611.36213](https://arxiv.org/abs/2611.36213)) — 196 discussions + 998 GitHub Actions security actions: requirements are routinely misimplemented even by experts, quantifying the trust we place in the automation supply chain.
+
+## 🛠 Projects & tools
+
+- **Shirudo** (Cisco × OpenAI, open source) — eBPF + AI-generated runtime exploit shields for unpatched Linux (see top story). The first mainstream open-source project to make "patch window" defense an agent task.
+- **Iris Cyber Prob monitors** (research, above) — activation-based misuse monitors are the plausible open-source follow-on to vendor agent-governance products (Perception, AgentSense, ANS).
+- **ARTEx/Cairn exposure persists** — publicly accessible pentest-agent servers remain findable on the web; Week 47's note stands, and the EC breach keeps raising the cost of leaving one exposed.
+
+## 🪤 Open problems this week
+
+1. **The patch window is now a defense product.** Shirudo makes "protect until patched" a shippable artifact — but AI-generated shields are themselves code that can be wrong. Who audits the shield? (Same accountability gap as autonomous triage from Week 47.)
+2. **MCP/tool-scope drift has no lifecycle.** SchemaCaps shows approval is a one-time event in every major client while tools keep changing. Re-approval-on-change is an obvious fix no client ships.
+3. **Agent-facing web is diverging from user-facing web.** Agent-targeted cloaking means what an agent "read" may not be what its user would have seen — forensics, compliance and liability all lean on an assumption the web no longer guarantees.
+4. **Consolidation vs. heterogeneity.** CrowdStrike–Zscaler and Palo Alto–Applied Compute both bet on one integrated platform; meanwhile runtime agent security (Perception, AgentSense, ANS, Iris-style monitors) is splintering into incompatible architectures. The industry is concentrating and fragmenting at the same time.
+
+## 📌 What to watch
+
+- Regulatory review of CrowdStrike–Zscaler: does the largest security deal ever clear antitrust scrutiny untouched?
+- Shirudo adoption: does an eBPF+LLM shield become a standard pre-patch control, or stay a demo? Watch for the first third-party audit of a generated shield.
+- Whether the Linux-kernel fix-rate study (arXiv:2611.41856) gets replicated on other ecosystems — it is the first quantitative test of "AI changed patching."
+- Anthropic's delayed model: the security community's read on what "safety hardening" means for cyber capabilities in practice.
 
 ---
 
