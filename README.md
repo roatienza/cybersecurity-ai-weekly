@@ -4,16 +4,19 @@ A weekly digest of what matters at the intersection of **cybersecurity and artif
 
 Maintained by [@roatienza](https://github.com/roatienza). New edition every Monday.
 
-**Latest edition: [Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)**
+**Latest edition: [Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)**
 
 **Table of contents** (latest first):
 
 | # | Edition | Week | Highlights |
 |---|---------|------|------------|
-| 1 | [Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md) | Nov 30–Dec 6, 2026 | Cairn siege on Perplexity; OpenAI+Anthropic crypto findings; agent governance products (Akamai, Nvidia); MCP security wave |
-| 2 | [Week 48 — Nov 23–30, 2026](issues/2026-W48-nov-23-30.md) | Nov 23–30, 2026 | CrowdStrike $43.9B Zscaler buy; Cisco×OpenAI Shirudo; College Board breach; Iris cyber-misuse monitors; MCP schema drift |
-| 3 | [Week 47 — Nov 16–23, 2026](issues/2026-W47-nov-16-23.md) | Nov 16–23, 2026 | GTIG exploit_agent; EC ARTEx breach; Cairn zero-day; MAI Cyber 2 Flash; Applied Compute $4.5B |
-| 4 | [Week 46 — Nov 9–16, 2026](issues/2026-W46-nov-09-16.md) | Nov 9–16, 2026 | FBI ARTEx flash alert; Claude Fable/Mythos 5.2; Cisco AI Defense × Mythos; Cloudflare agentic-web; CHECKMATE/HPTSA |
+| 1 | [Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md) | Dec 7–13, 2026 | NemesIIS exploited within hours; Artex AI framework hits 80+ US gov systems; Anthropic cryptanalysis ban + cryptographers' letter; Cyera $1B, Runlayer $90M |
+| 2 | [Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md) | Nov 30–Dec 6, 2026 | Cairn siege on Perplexity; OpenAI+Anthropic crypto findings; agent governance products (Akamai, Nvidia); MCP security wave |
+| 3 | [Week 48 — Nov 23–30, 2026](issues/2026-W48-nov-23-30.md) | Nov 23–30, 2026 | CrowdStrike $43.9B Zscaler buy; Cisco×OpenAI Shirudo; College Board breach; Iris cyber-misuse monitors; MCP schema drift |
+| 4 | [Week 47 — Nov 16–23, 2026](issues/2026-W47-nov-16-23.md) | Nov 16–23, 2026 | GTIG exploit_agent; EC ARTEx breach; Cairn zero-day; MAI Cyber 2 Flash; Applied Compute $4.5B |
+| 5 | [Week 46 — Nov 9–16, 2026](issues/2026-W46-nov-09-16.md) | Nov 9–16, 2026 | FBI ARTEx flash alert; Claude Fable/Mythos 5.2; Cisco AI Defense × Mythos; Cloudflare agentic-web; CHECKMATE/HPTSA |
+
+**[Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)**: An AI-driven attack wave hit 80+ US government systems, a national payment network and three insurers — with the Artex agentic offensive framework exploiting Microsoft's NemesIIS flaw within hours of the patch. Anthropic banned Claude from developing cryptanalysis; cryptographers publicly objected. Cyera raised $1B at $20B.
 
 **[Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)**: A suspected autonomous agent hacked an AWS decoy in under 13 minutes, and Perplexity published the full post-mortem of a two-week AI-agent siege. OpenAI and Anthropic confirmed their models found cryptography flaws. Agent governance became a product category.
 
